@@ -1,3 +1,3 @@
 All pages in this Wiki:
 
-- [API Docs](../API)
+- [API Docs](API)
