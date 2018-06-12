@@ -1,1 +1,3 @@
-Welcome to the wishlist-uwp wiki!
+All pages in this Wiki:
+
+- [API Docs](../API)
