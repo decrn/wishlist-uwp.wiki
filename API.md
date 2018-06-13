@@ -14,19 +14,26 @@ Returns: JSON
 
 - Invalid input
 ```
-[
-    { "message": "The Email field is required." },
-    { "message": "The Password field is required." }
-]
+{
+    "success": false,
+    "errors": [
+        { "message": "The Email field is required." },
+        { "message": "The Password field is required." }
+    ]
+}
 ```
 - Errors on registering
 ```
-[
-    {
-        "message": "User name 'test@domain.com' is already taken.".
-        "data": "DuplicateUserName"
-    }
-]
+
+{
+    "success": false,
+    "errors": [
+        {
+            "message": "User name 'test@domain.com' is already taken.".
+            "data": "DuplicateUserName"
+        }
+    ]
+}
 ```
 - String: JWT Token
 
@@ -39,22 +46,28 @@ Returns: JSON
 
 - Invalid input
 ```
-[
-    { "message": "The Email field is required." },
-    { "message": "The Password field is required." }
-]
+{
+    "success": false,
+    "errors": [
+        { "message": "The Email field is required." },
+        { "message": "The Password field is required." }
+    ]
+}
 ```
 - Failed login
 ```
-[
-    "message": "Not logged in"
-    "data": {
-        "succeeded": false,
-        "isLockedOut": false,
-        "isNotAllowed": false,
-        "requiresTwoFactor": false
-    }
-]
+{
+    "success": false,
+    "errors": [{
+        "message": "Not logged in",
+        "data": {
+            "succeeded": false,
+            "isLockedOut": false,
+            "isNotAllowed": false,
+            "requiresTwoFactor": false
+        }
+    }]
+}
 ```
 - String: JWT Token
 
