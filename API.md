@@ -95,22 +95,22 @@ The server will refuse connection without or with a invalid JWT token.
 ### Get Logged in User
 `GET /api/Users/`
 
-Returns: JSON User
+Returns: JSON User with owning lists (items not populated)
 
 ### Get User
 `GET /api/Users/{id}`
 
-Returns: JSON User with populated public OwningLists field
+Returns: JSON User with public owning lists (items not populated)
 
 ### All owned lists
 `GET /api/Users/Lists`
 
-Returns: JSON [List] of logged in user
+Returns: JSON [List] of logged in user (items not populated)
 
 ### All subscribed lists
 `GET /api/Users/Subscriptions`
 
-Returns: JSON [List] of logged in user
+Returns: JSON [List] of logged in user (items not populated)
 
 
 
@@ -175,3 +175,9 @@ For editing and (un)checking items.
 ### Delete Item
 `DELETE /api/Items/{id}`
 
+
+
+# TODO
+- Get and interact with personal notifications (requests for joining, send invitations, deadline coming up...)
+- Request access by email
+- Send invitations
