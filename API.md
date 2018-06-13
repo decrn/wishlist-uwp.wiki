@@ -102,6 +102,9 @@ Returns: JSON User with owning lists (items not populated)
 
 Returns: JSON User with public owning lists (items not populated)
 
+### Request access to user lists
+`POST /api/Users/{id}`
+
 ### All owned lists
 `GET /api/Users/Lists`
 
@@ -205,4 +208,4 @@ Returns: JSON list of all Notifications
 
 
 # TODO
-- Request access by email
+- Edit user
