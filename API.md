@@ -35,7 +35,11 @@ Returns: JSON
     ]
 }
 ```
-- String: JWT Token
+
+- Successful registration
+```
+{ "success": true, data: "JWT TOKEN" }
+```
 
 ### Login
 `POST /api/Account/Login`
@@ -69,7 +73,11 @@ Returns: JSON
     }]
 }
 ```
-- String: JWT Token
+
+- Successful login
+```
+{ "success": true, data: "JWT TOKEN" }
+```
 
 ### Logout
 `GET /api/Account/Logout`
