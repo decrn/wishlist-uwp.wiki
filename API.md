@@ -86,6 +86,7 @@ Returns: JSON
 # Private API Routes
 
 You need the following header: `Bearer: JWT Token`, you get a JWT token by logging in or registering.
+The server will refuse connection without or with a invalid JWT token.
 
 
 
