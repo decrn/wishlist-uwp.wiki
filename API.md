@@ -116,12 +116,17 @@ Returns: JSON [List] of logged in user (items not populated)
 
 ## Lists
 
-### Owned or subscribed list By ID
+### New list
+`POST /api/Lists/`
+
+- List model
+
+### Get owned or subscribed list By ID
 `GET /api/Lists/{id}`
 
 Returns: JSON List with all items
 
-### Edit list
+### Partial edit list
 `PATCH /api/Lists/{id}`
 
 - Partial list model like this:
@@ -135,10 +140,13 @@ Returns: JSON List with all items
 ]
 ```
 
-### New list
-`POST /api/Lists/{id}`
+### Overwrite list
+`PUT /api/Lists/{id}`
 
 - List model
+
+### Send invitations on list
+`POST /api/Lists/{id}`
 
 ### Delete List
 `DELETE /api/Lists/{id}`
@@ -190,8 +198,11 @@ Returns: JSON list of all Notifications
 ### Mark notification as read
 `PUT /api/Notifications/{id}`
 
+### Check for deadlines
+`GET /api/Notifications/Deadlines`
+
+Returns: JSON list of all Notifications
 
 
 # TODO
 - Request access by email
-- Send invitations
