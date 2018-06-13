@@ -5,6 +5,8 @@
 ### Register
 `POST /api/Account/Register`
 
+- FirstName
+- LastName
 - Email
 - Password
 
