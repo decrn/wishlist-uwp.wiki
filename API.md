@@ -177,7 +177,21 @@ For editing and (un)checking items.
 
 
 
+## Notifications
+
+### Get all notifications for user
+`GET /api/Notifications/`
+
+Returns: JSON list of all Notifications
+
+### Mark all notifications as read
+`PUT /api/Notifications/`
+
+### Mark notification as read
+`PUT /api/Notifications/{id}`
+
+
+
 # TODO
-- Get and interact with personal notifications (requests for joining, send invitations, deadline coming up...)
 - Request access by email
 - Send invitations
