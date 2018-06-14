@@ -78,6 +78,22 @@ Returns: JSON
 { "success": true, data: "JWT TOKEN" }
 ```
 
+### Change account details
+`POST /api/Account/Edit`
+- Email
+- FirstName
+- LastName
+
+Returns: JSON (format like login & register)
+
+### Change password
+`POST /api/Account/Password`
+- OldPassword
+- NewPassword
+- ConfirmPassword
+
+Returns: JSON (format like login & register)
+
 ### Logout
 `GET /api/Account/Logout`
 
@@ -205,8 +221,3 @@ Returns: JSON list of all Notifications
 `GET /api/Notifications/Deadlines`
 
 Returns: JSON list of all Notifications
-
-
-# TODO
-- Edit user
-- Reset password
