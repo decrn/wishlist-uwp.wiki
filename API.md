@@ -209,3 +209,4 @@ Returns: JSON list of all Notifications
 
 # TODO
 - Edit user
+- Reset password
