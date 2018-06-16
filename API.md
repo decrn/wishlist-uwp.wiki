@@ -37,7 +37,7 @@ Returns: JSON
 
 - Successful registration
 ```
-{ "success": true, data: "JWT TOKEN" }
+{ "success": true, data: { user: {USER MODEL}, token: "JWT TOKEN"} }
 ```
 
 ### Login
@@ -75,7 +75,7 @@ Returns: JSON
 
 - Successful login
 ```
-{ "success": true, data: "JWT TOKEN" }
+{ "success": true, data: { user: {USER MODEL}, token: "JWT TOKEN"} }
 ```
 
 ### Change account details
