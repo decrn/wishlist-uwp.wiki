@@ -217,7 +217,4 @@ Returns: JSON list of all Notifications
 ### Mark notification as read
 `PUT /api/Notifications/{id}`
 
-### Check for deadlines
-`GET /api/Notifications/Deadlines`
-
 Returns: JSON list of all Notifications
