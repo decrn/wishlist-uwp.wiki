@@ -103,7 +103,7 @@ Returns: JSON (format like login & register)
 ### Reset password
 `POST /api/Account/ResetPassword`
 - Email
-- NewPassword
+- Password
 - ConfirmPassword
 - Code (send via mail)
 
