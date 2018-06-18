@@ -214,7 +214,7 @@ Returns: JSON list of all Notifications
 ### Mark all notifications as read
 `PUT /api/Notifications/`
 
+Returns: JSON list of all Notifications
+
 ### Mark notification as read
 `PUT /api/Notifications/{id}`
-
-Returns: JSON list of all Notifications
