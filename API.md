@@ -94,6 +94,21 @@ Returns: JSON (format like login & register)
 
 Returns: JSON (format like login & register)
 
+### Forgot password
+`POST /api/Account/ForgotPassword`
+- Email
+
+Returns: JSON (format like login & register)
+
+### Reset password
+`POST /api/Account/ResetPassword`
+- Email
+- NewPassword
+- ConfirmPassword
+- Code (send via mail)
+
+Returns: JSON (format like login & register)
+
 ### Logout
 `GET /api/Account/Logout`
 
